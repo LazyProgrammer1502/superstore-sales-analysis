@@ -4,12 +4,8 @@
 This project analyzes sales data of a superstore to understand which regions, categories, and products drive the most sales, and how delivery performance varies by shipping mode. The dataset contains 9,800 orders with details such as order date, ship date, city, region, category, sub-category, product name, customer segment, and sales.
 
 ## Charts
-
-<img src="region_sales.png" width="600">
-<img src="monthly_trend.png" width="600">
 ![Sales by Region](region_sales.png)
 ![Sales by Category](category_sales.png)
-
 
 ## Tools Used
 - Python
