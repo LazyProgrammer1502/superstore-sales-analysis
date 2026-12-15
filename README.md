@@ -1,16 +1,19 @@
-Superstore Sales Analysis
-About the Project
+# Superstore Sales Analysis
+
+## About the Project
 This project analyzes sales data of a superstore to understand which regions, categories, and products drive the most sales, and how delivery performance varies by shipping mode. The dataset contains 9,800 orders with details such as order date, ship date, city, region, category, sub-category, product name, customer segment, and sales.
-Tools Used
-Python
-Pandas
-Matplotlib
-Jupyter Notebook
-Data Cleaning
-Loaded the CSV with `latin1` encoding to fix a UnicodeDecodeError caused by special characters in product names.
-Converted Order_Date and Ship_Date from text to datetime using `dayfirst=True`, as dates were in day/month/year format.
-Filled 11 missing Postal_Code values with 0 and converted the column back to integer (missing values had forced it to float).
-Checked for duplicate rows — none found.
+
+## Tools Used
+-Python
+-Pandas
+-Matplotlib
+-Jupyter Notebook
+
+##Data Cleaning
+-Loaded the CSV with `latin1` encoding to fix a UnicodeDecodeError caused by special characters in product names.
+-Converted Order_Date and Ship_Date from text to datetime using `dayfirst=True`, as dates were in day/month/year format.
+-Filled 11 missing Postal_Code values with 0 and converted the column back to integer (missing values had forced it to float).
+-Checked for duplicate rows — none found.
 Questions Answered
 Which region has the highest sales?
 Which category and sub-category have the highest sales?
