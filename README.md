@@ -3,6 +3,10 @@
 ## About the Project
 This project analyzes sales data of a superstore to understand which regions, categories, and products drive the most sales, and how delivery performance varies by shipping mode. The dataset contains 9,800 orders with details such as order date, ship date, city, region, category, sub-category, product name, customer segment, and sales.
 
+## Charts
+![Sales by Region](region_sales.png)
+![Sales by Category](category_sales.png)
+
 ## Tools Used
 - Python
 - Pandas
@@ -34,3 +38,8 @@ This project analyzes sales data of a superstore to understand which regions, ca
 - The **Consumer** segment contributes the most sales.
 - Sales peaked in **July 2018**.
 - **Standard Class** is the most used ship mode (about 60% of orders), and it is also the slowest — about 5 days on average. Overall average delivery time is about 4 days, while Same Day orders arrive the same day.
+
+## Recommendaions
+- Focus marketing on the West region and Technology category, which drive the most sales.
+- Promote Phones and Chairs, the two strongest sub-categories.
+- Encourage faster shipping options, since most orders use the slowest Standerd Class delivery.
