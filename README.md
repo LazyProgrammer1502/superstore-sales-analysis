@@ -6,6 +6,7 @@ This project analyzes sales data of a superstore to understand which regions, ca
 ## Charts
 ![Sales by Region](region_sales.png)
 ![Sales by Category](category_sales.png)
+![Sales by Sub Category(sub_category_sales.png)
 
 ## Tools Used
 - Python
@@ -39,7 +40,7 @@ This project analyzes sales data of a superstore to understand which regions, ca
 - Sales peaked in **July 2018**.
 - **Standard Class** is the most used ship mode (about 60% of orders), and it is also the slowest — about 5 days on average. Overall average delivery time is about 4 days, while Same Day orders arrive the same day.
 
-## Recommendaions
+## Recommendations
 - Focus marketing on the West region and Technology category, which drive the most sales.
 - Promote Phones and Chairs, the two strongest sub-categories.
-- Encourage faster shipping options, since most orders use the slowest Standerd Class delivery.
+- Encourage faster shipping options, since most orders use the slowest Standard Class delivery.
