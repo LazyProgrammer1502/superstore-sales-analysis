@@ -6,7 +6,7 @@ This project analyzes sales data of a superstore to understand which regions, ca
 ## Charts
 ![Sales by Region](region_sales.png)
 ![Sales by Category](category_sales.png)
-![Sales by Sub Category(sub_category_sales.png)
+![Sales by Sub Category](sub_category_sales.png)
 
 ## Tools Used
 - Python
